@@ -1,0 +1,17 @@
+# Test data for tests/test_search_streamer.py
+#
+# Each entry below becomes one test run. To add a case, copy an entry and change
+# the values - no Python code is needed.
+#
+# Fields
+#   id        (required) unique name; shown in the pytest report and used in file names
+#   query     (required) text typed into the Twitch search box; must be a category
+#             name, because the test opens that category from the suggestions
+#   scrolls   how many times to scroll down the live channels (default 2)
+#   enabled   set to false to skip the case without deleting it (default true)
+#   tags      extra pytest markers, e.g. [smoke] -> run with: pytest -m smoke
+
+- id: starcraft_ii
+  query: StarCraft II
+  scrolls: 2
+  tags: [smoke]

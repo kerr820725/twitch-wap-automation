@@ -1,0 +1,6 @@
+# Python 3.9+ (tested on 3.12)
+selenium>=4.25,<5
+pytest>=8.0,<9
+pytest-html>=4.1,<5
+Pillow>=10.0
+PyYAML>=6.0

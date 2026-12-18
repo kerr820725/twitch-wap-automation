@@ -1,0 +1,9 @@
+# Lint settings for Ruff (the VS Code Ruff extension and `ruff check .` read this file).
+# Test settings stay in pytest.ini.
+[tool.ruff]
+target-version = "py39"
+line-length = 110
+
+[tool.ruff.lint]
+# pycodestyle, pyflakes, bugbear, pyupgrade, ruff-specific, simplify
+select = ["E", "F", "W", "B", "UP", "RUF", "SIM"]
