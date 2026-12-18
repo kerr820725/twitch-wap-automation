@@ -28,7 +28,8 @@ Run every command from the project root (the folder that contains `pytest.ini`).
 
 ```bash
 # 1. Create and activate a virtual environment (once)
-py -3.12 -m venv .venv            # Windows; any Python 3.9+ works (python3 -m venv .venv on macOS / Linux)
+python --version                  # must be 3.9 or newer (use python3 on macOS / Linux)
+python -m venv .venv
 .venv\Scripts\activate            # Windows
 # source .venv/bin/activate       # macOS / Linux
 
